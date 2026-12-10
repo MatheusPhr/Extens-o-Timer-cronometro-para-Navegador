@@ -1,0 +1,183 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 350px;
+    min-height: 420px;
+    background: #111118;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    padding: 22px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+header h1 {
+    font-size: 23px;
+    color: #a78bfa;
+    margin-bottom: 6px;
+}
+
+header p {
+    font-size: 12px;
+    color: #888899;
+}
+
+.tabs {
+    display: flex;
+    background: #20202b;
+    padding: 5px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.tab {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 7px;
+    background: transparent;
+    color: #9999aa;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.tab.active {
+    background: #7c3aed;
+    color: white;
+}
+
+.section {
+    display: none;
+    text-align: center;
+}
+
+.section.active {
+    display: block;
+}
+
+.display {
+    font-size: 48px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin: 25px 0;
+    color: #ffffff;
+}
+
+.inputs {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.inputs input {
+    width: 65px;
+    padding: 10px;
+    border: 1px solid #343444;
+    border-radius: 8px;
+    background: #20202b;
+    color: white;
+    text-align: center;
+    font-size: 18px;
+}
+
+.inputs span {
+    font-size: 22px;
+}
+
+.presets {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    margin-bottom: 22px;
+}
+
+.preset {
+    padding: 7px 9px;
+    border: 1px solid #343444;
+    border-radius: 7px;
+    background: #20202b;
+    color: #ccccdd;
+    cursor: pointer;
+    font-size: 11px;
+}
+
+.preset:hover {
+    background: #39304f;
+}
+
+.controls {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+}
+
+.controls button {
+    flex: 1;
+    padding: 11px 5px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 12px;
+    transition: 0.2s;
+}
+
+.primary {
+    background: #7c3aed;
+    color: white;
+}
+
+.primary:hover {
+    background: #6d28d9;
+}
+
+.secondary {
+    background: #292936;
+    color: #dddded;
+}
+
+.secondary:hover {
+    background: #393947;
+}
+
+/* BOTÃO PARAR ALARME */
+
+.stop-alarm {
+    display: block;
+    margin: 14px auto 0;
+    padding: 8px 18px;
+    background: #2b2029;
+    color: #ff6b81;
+    border: 1px solid #59313e;
+    border-radius: 8px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.stop-alarm:hover {
+    background: #492633;
+    border-color: #ff6b81;
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #666677;
+    font-size: 10px;
+}

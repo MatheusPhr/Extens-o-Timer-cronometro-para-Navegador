@@ -1,0 +1,23 @@
+{
+    "manifest_version": 3,
+    "name": "Modern Timer",
+    "version": "1.0",
+    "description": "Um temporizador e cronômetro simples.",
+    "permissions": [
+        "alarms",
+        "storage",
+        "notifications",
+        "offscreen"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "action": {
+        "default_popup": "popup.html",
+        "default_title": "Modern Timer",
+        "default_icon": "icon.png"
+    },
+    "icons": {
+        "128": "icon.png"
+    }
+}

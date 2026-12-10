@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Alarme</title>
+</head>
+
+<body>
+
+    <audio id="alarmSound" src="alarm.mp3" autoplay loop></audio>
+
+    <script>
+        const audio = document.getElementById("alarmSound");
+
+        audio.play().catch(error => {
+            console.error("Erro ao tocar alarme:", error);
+        });
+
+        chrome.runtime.onMessage.addListener((message) => {
+
+            if (message.action === "playAlarm") {
+                audio.currentTime = 0;
+                audio.play();
+            }
+
+            if (
+                message.action === "stopAlarm" ||
+                message.action === "stopAlarmInOffscreen"
+            ) {
+                audio.pause();
+                audio.currentTime = 0;
+            }
+
+        });
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Timer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Modern Timer</h1>
+            <p>Seu tempo, sob controle.</p>
+        </header>
+
+        <nav class="tabs">
+            <button id="timerTab" class="tab active">Temporizador</button>
+            <button id="stopwatchTab" class="tab">Cronômetro</button>
+        </nav>
+
+        <main>
+
+            <section id="timerSection" class="section active">
+
+                <div class="display" id="timerDisplay">25:00</div>
+
+                <div class="inputs">
+                    <input type="number" id="minutes" min="0" max="999" value="25">
+                    <span>:</span>
+                    <input type="number" id="seconds" min="0" max="59" value="0">
+                </div>
+
+                <div class="presets">
+                    <button class="preset" data-minutes="1">1 min</button>
+                    <button class="preset" data-minutes="5">5 min</button>
+                    <button class="preset" data-minutes="10">10 min</button>
+                    <button class="preset" data-minutes="25">25 min</button>
+                    <button class="preset" data-minutes="30">30 min</button>
+                </div>
+
+                <div class="controls">
+                    <button id="startTimer" class="primary">Iniciar</button>
+                    <button id="pauseTimer" class="secondary">Pausar</button>
+                    <button id="resetTimer" class="secondary">Resetar</button>
+                </div>
+
+                <button id="stopAlarm" class="stop-alarm">
+                    ✕ Parar alarme
+                </button>
+
+            </section>
+
+            <section id="stopwatchSection" class="section">
+
+                <div class="display" id="stopwatchDisplay">00:00:00</div>
+
+                <div class="controls">
+                    <button id="startStopwatch" class="primary">Iniciar</button>
+                    <button id="pauseStopwatch" class="secondary">Pausar</button>
+                    <button id="resetStopwatch" class="secondary">Resetar</button>
+                </div>
+
+            </section>
+
+        </main>
+
+        <footer>
+            <p>Modern Timer © 2026</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
